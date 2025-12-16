@@ -36,18 +36,19 @@ public class ControllerAgenda {
  
     public ModelAgenda buscarAgendaPorNome(String nome) {
         List<ModelAgenda> agenda = dao.listarTodos();
-        
+        System.out.println(nome);
         // busca o cliente na lista
         for (ModelAgenda Agenda : agenda) {
-            if (Agenda.getCpf().equals(nome)) {
+            if (Agenda.getNome().equals(nome)) {
                 return Agenda; // Agenda encontrado
             }
         }
+     
         return null; // Agenda nao encontrado
     }
  
     public boolean atualizarAgenda(String nome, String data, int novaHorario) {
-        // cpf é a chave
+        // nome 
         ModelAgenda AgendaAtualizado = new ModelAgenda(nome, data, novaHorario);
         
         // delega a persistência ao DAO

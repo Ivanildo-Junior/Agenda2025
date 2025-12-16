@@ -187,18 +187,18 @@ public class ViewEditarAgenda extends javax.swing.JFrame {
 
     private void ColocarNomeEmCadastroActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_ColocarNomeEmCadastroActionPerformed
         // TODO add your handling code here:
-        ColocarNomeEmCadastro.setText("Digite seu nome ");
+        
 
     }//GEN-LAST:event_ColocarNomeEmCadastroActionPerformed
 
     private void DigitarDataActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_DigitarDataActionPerformed
         // TODO add your handling code here:
-        ColocarNomeEmCadastro.setText("  /  /  ");
+        
     }//GEN-LAST:event_DigitarDataActionPerformed
 
     private void DigitarHorarioActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_DigitarHorarioActionPerformed
         // TODO add your handling code here:
-        ColocarNomeEmCadastro.setText("     ");
+        
     }//GEN-LAST:event_DigitarHorarioActionPerformed
 
     private void jButtonBotaoSalvarEmCadastroActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButtonBotaoSalvarEmCadastroActionPerformed
@@ -207,9 +207,9 @@ public class ViewEditarAgenda extends javax.swing.JFrame {
         String data = DigitarData.getText(); // Captura o CPF para passar
         int horario = 0;
         try {
-            horario = Integer.parseInt(DigitarHorario.getText());
+            horario = Integer.parseInt(ColocarNomeEmCadastro.getText());
         } catch (NumberFormatException e) {
-            javax.swing.JOptionPane.showMessageDialog(this, "horario inválida. Por favor, digite horario.");
+            javax.swing.JOptionPane.showMessageDialog(this, "Nome inválida. Por favor, digite Nome.");
             return;
         }
         ControllerAgenda agenda = new ControllerAgenda();

@@ -38,6 +38,7 @@ public class ViewCadastrarAgenda extends javax.swing.JFrame {
         jButtonBotaoVoltarParaMenu = new javax.swing.JButton();
         jLabelOqueSeraFeitoCadastro = new javax.swing.JLabel();
         OqueSeraFeito = new javax.swing.JTextField();
+        jButtonBotaoEditarEmCadastro = new javax.swing.JButton();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
 
@@ -106,6 +107,16 @@ public class ViewCadastrarAgenda extends javax.swing.JFrame {
 
         OqueSeraFeito.setBackground(new java.awt.Color(204, 204, 204));
 
+        jButtonBotaoEditarEmCadastro.setBackground(new java.awt.Color(51, 153, 255));
+        jButtonBotaoEditarEmCadastro.setFont(new java.awt.Font("Segoe UI", 1, 24)); // NOI18N
+        jButtonBotaoEditarEmCadastro.setForeground(new java.awt.Color(255, 255, 255));
+        jButtonBotaoEditarEmCadastro.setText("EDITAR");
+        jButtonBotaoEditarEmCadastro.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                jButtonBotaoEditarEmCadastroActionPerformed(evt);
+            }
+        });
+
         javax.swing.GroupLayout jPanel1Layout = new javax.swing.GroupLayout(jPanel1);
         jPanel1.setLayout(jPanel1Layout);
         jPanel1Layout.setHorizontalGroup(
@@ -119,21 +130,22 @@ public class ViewCadastrarAgenda extends javax.swing.JFrame {
                         .addGap(0, 25, Short.MAX_VALUE)
                         .addComponent(jLabelCriarAgenda))
                     .addGroup(jPanel1Layout.createSequentialGroup()
-                        .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
-                            .addComponent(ColocarNomeEmCadastro, javax.swing.GroupLayout.DEFAULT_SIZE, 408, Short.MAX_VALUE)
-                            .addComponent(jLabelnNomeCadastro)
-                            .addComponent(jLabel3)
-                            .addComponent(jLabel4)
-                            .addComponent(DigitarHorario, javax.swing.GroupLayout.PREFERRED_SIZE, 140, javax.swing.GroupLayout.PREFERRED_SIZE)
-                            .addComponent(jLabelOqueSeraFeitoCadastro)
-                            .addComponent(DigitarData, javax.swing.GroupLayout.PREFERRED_SIZE, 216, javax.swing.GroupLayout.PREFERRED_SIZE)
-                            .addComponent(OqueSeraFeito))
+                        .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
+                            .addGroup(jPanel1Layout.createSequentialGroup()
+                                .addComponent(jButtonBotaoSalvarEmCadastro, javax.swing.GroupLayout.PREFERRED_SIZE, 141, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                .addGap(82, 82, 82)
+                                .addComponent(jButtonBotaoEditarEmCadastro, javax.swing.GroupLayout.PREFERRED_SIZE, 141, javax.swing.GroupLayout.PREFERRED_SIZE))
+                            .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
+                                .addComponent(ColocarNomeEmCadastro, javax.swing.GroupLayout.DEFAULT_SIZE, 408, Short.MAX_VALUE)
+                                .addComponent(jLabelnNomeCadastro)
+                                .addComponent(jLabel3)
+                                .addComponent(jLabel4)
+                                .addComponent(DigitarHorario, javax.swing.GroupLayout.PREFERRED_SIZE, 140, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                .addComponent(jLabelOqueSeraFeitoCadastro)
+                                .addComponent(DigitarData, javax.swing.GroupLayout.PREFERRED_SIZE, 216, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                .addComponent(OqueSeraFeito)))
                         .addGap(0, 0, Short.MAX_VALUE)))
                 .addContainerGap(75, Short.MAX_VALUE))
-            .addGroup(jPanel1Layout.createSequentialGroup()
-                .addGap(240, 240, 240)
-                .addComponent(jButtonBotaoSalvarEmCadastro, javax.swing.GroupLayout.PREFERRED_SIZE, 141, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
         );
         jPanel1Layout.setVerticalGroup(
             jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
@@ -162,7 +174,9 @@ public class ViewCadastrarAgenda extends javax.swing.JFrame {
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
                 .addComponent(OqueSeraFeito, javax.swing.GroupLayout.PREFERRED_SIZE, 72, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addGap(18, 18, 18)
-                .addComponent(jButtonBotaoSalvarEmCadastro, javax.swing.GroupLayout.PREFERRED_SIZE, 70, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(jButtonBotaoSalvarEmCadastro, javax.swing.GroupLayout.PREFERRED_SIZE, 70, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(jButtonBotaoEditarEmCadastro, javax.swing.GroupLayout.PREFERRED_SIZE, 70, javax.swing.GroupLayout.PREFERRED_SIZE))
                 .addContainerGap(93, Short.MAX_VALUE))
         );
 
@@ -225,6 +239,13 @@ public class ViewCadastrarAgenda extends javax.swing.JFrame {
         }
     }//GEN-LAST:event_jButtonBotaoSalvarEmCadastroActionPerformed
 
+    private void jButtonBotaoEditarEmCadastroActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButtonBotaoEditarEmCadastroActionPerformed
+        // TODO add your handling code here:
+        this.dispose();
+        ViewEditarAgenda ViewEditarAgenda = new ViewEditarAgenda();
+        ViewEditarAgenda.setVisible(true);
+    }//GEN-LAST:event_jButtonBotaoEditarEmCadastroActionPerformed
+
     /**
      * @param args the command line arguments
      */
@@ -265,6 +286,7 @@ public class ViewCadastrarAgenda extends javax.swing.JFrame {
     private javax.swing.JTextField DigitarData;
     private javax.swing.JTextField DigitarHorario;
     private javax.swing.JTextField OqueSeraFeito;
+    private javax.swing.JButton jButtonBotaoEditarEmCadastro;
     private javax.swing.JButton jButtonBotaoSalvarEmCadastro;
     private javax.swing.JButton jButtonBotaoVoltarParaMenu;
     private javax.swing.JLabel jLabel3;

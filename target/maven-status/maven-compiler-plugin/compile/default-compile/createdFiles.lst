@@ -4,6 +4,7 @@ view\ViewCadastrarAgenda$5.class
 view\ViewMenuAgenda.class
 model\AgendaDao.class
 view\ViewEditarAgenda$1.class
+view\ViewlistaDaAgenda$7.class
 view\ViewEditarAgenda$4.class
 view\ViewMenuAgenda$1.class
 view\ViewCadastrarAgenda$3.class
@@ -24,5 +25,6 @@ view\ViewCadastrarAgenda$6.class
 view\ViewlistaDaAgenda$5.class
 controller\ControllerAgenda.class
 view\ViewCadastrarAgenda$1.class
+view\ViewCadastrarAgenda$7.class
 view\ViewEditarAgenda$3.class
 view\ViewMenuAgenda$3.class

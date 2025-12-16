@@ -51,8 +51,8 @@ public class AgendaDao {
                 if (linha.trim().isEmpty()) continue;
                 
                 ModelAgenda AgendaItem = parseAgenda(linha);
-                if (Agenda != null) {
-                    AgendaItem.add(AgendaItem);
+                if (AgendaItem != null) {
+                    Agenda.add(AgendaItem);
                 }
             }
         } catch (IOException e) {
@@ -84,7 +84,7 @@ public class AgendaDao {
         
         // procura e atualiza na linha da memoria
         for (int i = 0; i < Agenda.size(); i++) {
-            if (Agenda.get(i).getCpf().equals(AgendaAtualizado.getCpf())) {
+            if (Agenda.get(i).getdata().equals(AgendaAtualizado.getdata())) {
                 Agenda.set(i, AgendaAtualizado); // quem vai substituir o cliente naquela linha
                 encontrado = true;
                 break;
@@ -106,7 +106,7 @@ public class AgendaDao {
         
         // cria uma nova lista sem o agendamento
         List<ModelAgenda> AgendaRestantes = Agenda.stream()
-            .filter(c -> !c.getCpf().equals(data))
+            .filter(c -> !c.getdata().equals(data))
             .collect(Collectors.toList());
         
         // ver se a Agenda foi alterada ou removido

@@ -14,6 +14,7 @@ import model.ModelAgenda;
 public class ViewlistaDaAgenda extends javax.swing.JFrame {
 
     ModelAgenda agenda;
+    private String ModelAgenda;
     public ViewlistaDaAgenda() {
         initComponents();
     }
@@ -34,7 +35,7 @@ public class ViewlistaDaAgenda extends javax.swing.JFrame {
         jButtonBuscarNome = new javax.swing.JButton();
         jLabel2 = new javax.swing.JLabel();
         jLabel3 = new javax.swing.JLabel();
-        OndeApareceLista = new javax.swing.JTextField();
+        OndeApareceNome = new javax.swing.JTextField();
         jButtonBotaoVoltarParaMenu1 = new javax.swing.JButton();
         jButtonBuscarNome1 = new javax.swing.JButton();
 
@@ -82,10 +83,12 @@ public class ViewlistaDaAgenda extends javax.swing.JFrame {
         jLabel3.setForeground(new java.awt.Color(0, 51, 153));
         jLabel3.setText("LISTA DE TAREFAS");
 
-        OndeApareceLista.setBackground(new java.awt.Color(204, 204, 204));
-        OndeApareceLista.addActionListener(new java.awt.event.ActionListener() {
+        OndeApareceNome.setBackground(new java.awt.Color(204, 204, 204));
+        OndeApareceNome.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
+        OndeApareceNome.setForeground(new java.awt.Color(0, 0, 102));
+        OndeApareceNome.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                OndeApareceListaActionPerformed(evt);
+                OndeApareceNomeActionPerformed(evt);
             }
         });
 
@@ -103,6 +106,11 @@ public class ViewlistaDaAgenda extends javax.swing.JFrame {
         jButtonBuscarNome1.setFont(new java.awt.Font("Segoe UI", 1, 24)); // NOI18N
         jButtonBuscarNome1.setForeground(new java.awt.Color(0, 51, 153));
         jButtonBuscarNome1.setText("DELETAR");
+        jButtonBuscarNome1.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                jButtonBuscarNome1ActionPerformed(evt);
+            }
+        });
 
         javax.swing.GroupLayout jPanel1Layout = new javax.swing.GroupLayout(jPanel1);
         jPanel1.setLayout(jPanel1Layout);
@@ -119,7 +127,7 @@ public class ViewlistaDaAgenda extends javax.swing.JFrame {
                             .addComponent(jLabel2)
                             .addComponent(DigitarNomeParaBuscar, javax.swing.GroupLayout.PREFERRED_SIZE, 343, javax.swing.GroupLayout.PREFERRED_SIZE)
                             .addComponent(jLabel3)
-                            .addComponent(OndeApareceLista, javax.swing.GroupLayout.PREFERRED_SIZE, 343, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                            .addComponent(OndeApareceNome, javax.swing.GroupLayout.PREFERRED_SIZE, 343, javax.swing.GroupLayout.PREFERRED_SIZE)))
                     .addGroup(jPanel1Layout.createSequentialGroup()
                         .addGap(246, 246, 246)
                         .addComponent(jButtonBuscarNome))
@@ -147,8 +155,8 @@ public class ViewlistaDaAgenda extends javax.swing.JFrame {
                 .addGap(18, 18, 18)
                 .addComponent(jLabel3)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
-                .addComponent(OndeApareceLista, javax.swing.GroupLayout.PREFERRED_SIZE, 247, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addGap(34, 34, 34)
+                .addComponent(OndeApareceNome, javax.swing.GroupLayout.PREFERRED_SIZE, 44, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addGap(237, 237, 237)
                 .addComponent(jButtonBuscarNome1)
                 .addContainerGap(35, Short.MAX_VALUE))
         );
@@ -186,17 +194,33 @@ public class ViewlistaDaAgenda extends javax.swing.JFrame {
          ControllerAgenda agenda = new ControllerAgenda();
         String busca = DigitarNomeParaBuscar.getText();
         this.agenda = agenda.buscarAgendaPorNome(busca);
+        if(this.agenda == null){
+            //mensagem de erro - caixa e dialogo
+        }{
+        OndeApareceNome.setText(this.agenda.getNome());{
+         
+        }
+            
+    }
+     
     }//GEN-LAST:event_jButtonBuscarNomeActionPerformed
 
     private void DigitarNomeParaBuscarActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_DigitarNomeParaBuscarActionPerformed
         // TODO add your handling code here:
+        
     }//GEN-LAST:event_DigitarNomeParaBuscarActionPerformed
 
-    private void OndeApareceListaActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_OndeApareceListaActionPerformed
+    private void OndeApareceNomeActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_OndeApareceNomeActionPerformed
+    // TODO add your handling code here:
+        
+  
+            
+    }//GEN-LAST:event_OndeApareceNomeActionPerformed
+
+    private void jButtonBuscarNome1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButtonBuscarNome1ActionPerformed
         // TODO add your handling code here:
-        this.agenda  //e vai mostrar as informações da agenda que tem nessa variavel aqui nesse espaço
-                ;
-    }//GEN-LAST:event_OndeApareceListaActionPerformed
+        
+    }//GEN-LAST:event_jButtonBuscarNome1ActionPerformed
 
     /**
      * @param args the command line arguments
@@ -235,7 +259,7 @@ public class ViewlistaDaAgenda extends javax.swing.JFrame {
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
     private javax.swing.JTextField DigitarNomeParaBuscar;
-    private javax.swing.JTextField OndeApareceLista;
+    private javax.swing.JTextField OndeApareceNome;
     private javax.swing.JButton jButtonBotaoVoltarParaMenu;
     private javax.swing.JButton jButtonBotaoVoltarParaMenu1;
     private javax.swing.JButton jButtonBuscarNome;
